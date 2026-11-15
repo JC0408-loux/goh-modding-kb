@@ -1,0 +1,288 @@
+map_dir	pak	missions(size)	info
+multi/dcg_Kymhi_Airfield	resource/dlc1.pak	campaign_capture_the_flag(744K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=desert
+multi/dcg_Kymhi_Airfield_Winter	resource/dlc1.pak	campaign_capture_the_flag(823K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=winter
+multi/dcg_Laisniemi	resource/dlc1.pak	campaign_capture_the_flag(727K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_Laisniemi_Winter	resource/dlc1.pak	campaign_capture_the_flag(853K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=desert
+multi/dcg_Vainikalan	resource/dlc1.pak	campaign_capture_the_flag(742K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_Vainikalan_winter	resource/dlc1.pak	campaign_capture_the_flag(824K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=desert
+multi/dcg_hanhijarvi	resource/dlc1.pak	campaign_capture_the_flag(740K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_hanhijarvi_winter	resource/dlc1.pak	campaign_capture_the_flag(875K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=winter
+multi/dcg_karvola	resource/dlc1.pak	campaign_capture_the_flag(734K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=desert
+multi/dcg_karvola_winter	resource/dlc1.pak	campaign_capture_the_flag(957K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=wood
+multi/dcg_kirjavala	resource/dlc1.pak	campaign_capture_the_flag(729K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=desert
+multi/dcg_kirjavala_winter	resource/dlc1.pak	campaign_capture_the_flag(830K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=winter
+multi/dcg_kirkenes_airfield	resource/dlc1.pak	campaign_capture_the_flag(784K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=winter
+multi/dcg_kylmapuro	resource/dlc1.pak	campaign_capture_the_flag(740K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_kylmapuro_winter	resource/dlc1.pak	campaign_capture_the_flag(898K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=winter
+multi/dcg_lakhta	resource/dlc1.pak	campaign_capture_the_flag(579K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_lakhta_Winter	resource/dlc1.pak	campaign_capture_the_flag(775K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=winter
+multi/dcg_mannerheim	resource/dlc1.pak	campaign_capture_the_flag(727K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=winter
+multi/dcg_mikli	resource/dlc1.pak	campaign_capture_the_flag(734K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_mikli_winter	resource/dlc1.pak	campaign_capture_the_flag(736K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=desert
+multi/dcg_natramala	resource/dlc1.pak	campaign_capture_the_flag(732K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_natramala_winter	resource/dlc1.pak	campaign_capture_the_flag(734K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=winter
+multi/dcg_puhoksen	resource/dlc1.pak	campaign_capture_the_flag(744K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_puhoksen_winter	resource/dlc1.pak	campaign_capture_the_flag(747K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=desert
+multi/dcg_tormasenvaara	resource/dlc1.pak	campaign_capture_the_flag(614K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=desert
+single/01-rus_skirmish/1941_07-rus_smolensk	resource/dlc1.pak	0(1957K)	
+single/01-rus_skirmish/1942_10-rus_stalingrad_volga	resource/dlc1.pak	0(1946K)	
+single/01-rus_skirmish/1944_07-rus_op_bagration	resource/dlc1.pak	0(1852K)	
+single/01-rus_skirmish/1945_04-rus_seelow_heights	resource/dlc1.pak	0(1957K)	
+single/02-ger_skirmish/1941_11-ger_moscow	resource/dlc1.pak	0(1798K)	
+single/02-ger_skirmish/1942_11-ger_mamayev_kurgan	resource/dlc1.pak	0(1801K)	
+single/02-ger_skirmish/1943_02-ger_kharkov	resource/dlc1.pak	0(1838K)	
+single/02-ger_skirmish/1945-04-ger_berlin	resource/dlc1.pak	0(1940K)	
+single/03-fin/1939_12_kollaa	resource/dlc1.pak	0(1568K)	maxPlayers=4
+single/03-fin/1939_12_summa	resource/dlc1.pak	0(794K)	
+single/03-fin/1940_01_Raate_Road	resource/dlc1.pak	0(619K)	
+single/03-fin/1941_08_ino_station	resource/dlc1.pak	0(728K)	
+single/03-fin/1941_08_porlampi	resource/dlc1.pak	0(560K)	
+single/03-fin/1944_06_tali-ilhantala	resource/dlc1.pak	0(688K)	
+single/03-fin/1944_10_tornio	resource/dlc1.pak	0(501K)	
+single/03-fin_skirmish/1940_02-fin_honkaniemi	resource/dlc1.pak	0(1937K)	
+single/03-fin_skirmish/1941_07-fin_petrozavodsk	resource/dlc1.pak	0(1752K)	
+single/03-fin_skirmish/1941_08-fin_polar_fox_alakurtti	resource/dlc1.pak	0(1860K)	
+single/03-fin_skirmish/1944_07-fin_ilomantsi	resource/dlc1.pak	0(1780K)	
+single/01-rus/1942_09_pavlovs_house	resource/dlc2.pak	0(617K)	maxPlayers=4
+single/01-rus/1943_07_ponyri	resource/dlc2.pak	0(1116K)	maxPlayers=4
+single/01-rus/1943_11_kiev	resource/dlc2.pak	0(522K)	maxPlayers=4
+single/01-rus/1945_04_konigsberg	resource/dlc2.pak	0(1045K)	maxPlayers=4
+single/02-ger/1942_06_sevastopol	resource/dlc2.pak	0(1625K)	maxPlayers=4
+single/02-ger/1944_03_narva	resource/dlc2.pak	0(899K)	maxPlayers=4
+single/02-ger/1944_09_yugoslavia	resource/dlc2.pak	0(753K)	maxPlayers=4
+single/02-ger/1945_03_spring-awakening	resource/dlc2.pak	0(914K)	maxPlayers=4
+multi/dcg_anciens	resource/dlc3.pak	campaign_capture_the_flag(732K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_atzerath_valley	resource/dlc3.pak	campaign_capture_the_flag(858K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=winter
+multi/dcg_bubingen	resource/dlc3.pak	campaign_capture_the_flag(719K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=desert
+multi/dcg_cadran_chateau	resource/dlc3.pak	campaign_capture_the_flag(735K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_crisbecq_battery	resource/dlc3.pak	campaign_capture_the_flag(739K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_deulin_chataeu	resource/dlc3.pak	campaign_capture_the_flag(824K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=winter
+multi/dcg_dom_burtgen	resource/dlc3.pak	campaign_capture_the_flag(817K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=winter
+multi/dcg_flooded_lowlands	resource/dlc3.pak	campaign_capture_the_flag(753K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_gullheim_airfield	resource/dlc3.pak	campaign_capture_the_flag(777K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=desert
+multi/dcg_heistern	resource/dlc3.pak	campaign_capture_the_flag(851K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=desert
+multi/dcg_hill_331	resource/dlc3.pak	campaign_capture_the_flag(821K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=desert
+multi/dcg_honsfeld	resource/dlc3.pak	campaign_capture_the_flag(798K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=winter
+multi/dcg_hotton	resource/dlc3.pak	campaign_capture_the_flag(820K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=winter
+multi/dcg_houdremont	resource/dlc3.pak	campaign_capture_the_flag(795K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=winter
+multi/dcg_hurtgenwald	resource/dlc3.pak	campaign_capture_the_flag(770K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=desert
+multi/dcg_isigny_ruins	resource/dlc3.pak	campaign_capture_the_flag(720K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=desert
+multi/dcg_la_vallee	resource/dlc3.pak	campaign_capture_the_flag(737K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=desert
+multi/dcg_lalobbe	resource/dlc3.pak	campaign_capture_the_flag(841K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=desert
+multi/dcg_malschbach	resource/dlc3.pak	campaign_capture_the_flag(815K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=desert
+multi/dcg_martinville_ridge	resource/dlc3.pak	campaign_capture_the_flag(740K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_maupertus_airfield	resource/dlc3.pak	campaign_capture_the_flag(700K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_pont_hebert	resource/dlc3.pak	campaign_capture_the_flag(737K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_purple_heart_lane	resource/dlc3.pak	campaign_capture_the_flag(754K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_ranes	resource/dlc3.pak	campaign_capture_the_flag(725K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_rouncy	resource/dlc3.pak	campaign_capture_the_flag(459K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_sainte_marie_du_mont	resource/dlc3.pak	campaign_capture_the_flag(464K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_samree	resource/dlc3.pak	campaign_capture_the_flag(645K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=winter
+multi/dcg_samree_depot	resource/dlc3.pak	campaign_capture_the_flag(922K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=winter
+multi/dcg_schoppen	resource/dlc3.pak	campaign_capture_the_flag(565K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=winter
+multi/dcg_semois_river	resource/dlc3.pak	campaign_capture_the_flag(969K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=desert
+multi/dcg_sieg_river	resource/dlc3.pak	campaign_capture_the_flag(789K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=desert
+multi/dcg_utah_beach	resource/dlc3.pak	campaign_capture_the_flag(734K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_verviers_airfield	resource/dlc3.pak	campaign_capture_the_flag(882K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=winter
+single/02-ger-west/1944_06_saint_lo_hills	resource/dlc3.pak	0(1053K)	
+single/02-ger-west/1944_08_07_luttich	resource/dlc3.pak	0(915K)	
+single/02-ger-west/1944_08_19_falaise_escape	resource/dlc3.pak	0(554K)	
+single/02-ger-west/1944_12_samree	resource/dlc3.pak	0(1335K)	
+single/02-ger-west/1945_01_thirimont	resource/dlc3.pak	0(916K)	
+single/02-ger-west/1945_04_ruhr_pocket	resource/dlc3.pak	0(994K)	
+single/04-usa/1944_06_pointe_du_hoc	resource/dlc3.pak	0(1461K)	maxPlayers=4
+single/04-usa/1944_07_hedgerow_hell	resource/dlc3.pak	0(1451K)	
+single/04-usa/1944_07_skirmish_operation_cobra	resource/dlc3.pak	0(1756K)	
+single/04-usa/1944_08_mortain	resource/dlc3.pak	0(623K)	
+single/04-usa/1944_08_skirmish_falaise_pocket	resource/dlc3.pak	0(1758K)	
+single/04-usa/1944_10_skirmish_hurtgen_forest	resource/dlc3.pak	0(1790K)	
+single/04-usa/1944_12_hill400	resource/dlc3.pak	0(1012K)	
+single/04-usa/1944_12_hotton	resource/dlc3.pak	0(732K)	
+single/04-usa/1944_12_skirmish_bulge	resource/dlc3.pak	0(1933K)	
+single/04-usa/1945_03_cologne	resource/dlc3.pak	0(719K)	
+single/06-bonus/1941_12_feodosia	resource/dlc5.pak	0(766K)	maxPlayers=4
+single/06-bonus/1944_03_trap	resource/dlc5.pak	0(519K)	maxPlayers=4
+single/06-bonus/1945_04_yugoslavia	resource/dlc5.pak	0(764K)	maxPlayers=4
+multi/0_frontlines/1v1_barbarossa	resource/map/multi.pak	frontlines(160K)	maxPlayers=2 texMod=camo
+multi/0_frontlines/1v1_cobra	resource/map/multi.pak	frontlines(162K)	maxPlayers=2 texMod=camo
+multi/0_frontlines/1v1_karjala	resource/map/multi.pak	frontlines(155K)	maxPlayers=2 texMod=camo
+multi/0_frontlines/1v1_reichswald_aut	resource/map/multi.pak	frontlines(160K)	maxPlayers=2 texMod=camo
+multi/0_frontlines/2v2_bastogne	resource/map/multi.pak	frontlines(295K)	maxPlayers=4 texMod=winter
+multi/0_frontlines/2v2_blitzkrieg	resource/map/multi.pak	frontlines(291K)	maxPlayers=4 texMod=camo
+multi/0_frontlines/2v2_stalingrad_factory	resource/map/multi.pak	frontlines(291K)	maxPlayers=4 texMod=winter
+multi/0_frontlines/2v2_tali_ihantala	resource/map/multi.pak	frontlines(286K)	maxPlayers=4 texMod=camo
+multi/0_frontlines/3v3_crimea	resource/map/multi.pak	frontlines(423K)	maxPlayers=6 texMod=camo
+multi/0_frontlines/3v3_hells_highway	resource/map/multi.pak	frontlines(421K)	maxPlayers=6 texMod=camo
+multi/0_frontlines/3v3_normandy	resource/map/multi.pak	frontlines(425K)	maxPlayers=6 texMod=camo
+multi/0_frontlines/3v3_volga	resource/map/multi.pak	frontlines(423K)	maxPlayers=6 texMod=camo
+multi/0_frontlines/4v4_goodwood	resource/map/multi.pak	frontlines(554K)	maxPlayers=8 texMod=camo
+multi/0_frontlines/4v4_kursk	resource/map/multi.pak	frontlines(555K)	maxPlayers=8 texMod=camo
+multi/0_frontlines/4v4_mannerheim	resource/map/multi.pak	frontlines(553K)	maxPlayers=8 texMod=winter
+multi/0_frontlines/4v4_siegfried	resource/map/multi.pak	frontlines(555K)	maxPlayers=8 texMod=camo
+multi/1v1_Hiekalla	resource/map/multi.pak	ammunition(84K) battle_zones(60K)	maxPlayers=2 texMod=winter
+multi/1v1_Jarven	resource/map/multi.pak	ammunition(43K) battle_zones(33K)	maxPlayers=2 texMod=camo
+multi/1v1_Reka	resource/map/multi.pak	ammunition(49K) battle_zones(31K)	maxPlayers=2 texMod=camo
+multi/1v1_balzerweg	resource/map/multi.pak	ammunition(48K) battle_zones(40K)	maxPlayers=2 texMod=camo
+multi/1v1_crossing	resource/map/multi.pak	battle_zones(34K)	maxPlayers=2 texMod=camo
+multi/1v1_fall_gelb_sum	resource/map/multi.pak	ammunition(43K) battle_zones(35K)	maxPlayers=2 texMod=camo
+multi/1v1_farmland	resource/map/multi.pak	ammunition(66K) battle_zones(43K)	maxPlayers=2
+multi/1v1_farmstead	resource/map/multi.pak	ammunition(59K) battle_zones(35K)	maxPlayers=2 texMod=camo
+multi/1v1_forssa_dam	resource/map/multi.pak	ammunition(48K) battle_zones(32K)	maxPlayers=2 texMod=camo
+multi/1v1_holzbach	resource/map/multi.pak	ammunition(97K) battle_zones(93K)	maxPlayers=2 texMod=camo
+multi/1v1_isigny_ruins	resource/map/multi.pak	ammunition(45K) battle_zones(38K)	maxPlayers=2 texMod=camo
+multi/1v1_kalinin	resource/map/multi.pak	ammunition(66K) battle_zones(51K)	maxPlayers=2
+multi/1v1_ladoga	resource/map/multi.pak	ammunition(62K) battle_zones(37K)	maxPlayers=2 texMod=winter
+multi/1v1_losheim_gap	resource/map/multi.pak	ammunition(91K) battle_zones(83K)	maxPlayers=2 texMod=winter
+multi/1v1_nevel	resource/map/multi.pak	battle_zones(49K)	maxPlayers=2 texMod=camo
+multi/1v1_oosterbeek_sum	resource/map/multi.pak	ammunition(40K) battle_zones(36K)	maxPlayers=2 texMod=camo
+multi/1v1_oryol	resource/map/multi.pak	battle_zones(53K)	maxPlayers=2
+multi/1v1_ouren_valley	resource/map/multi.pak	ammunition(115K) battle_zones(106K)	maxPlayers=2 texMod=winter
+multi/1v1_radar_hill	resource/map/multi.pak	ammunition(46K) battle_zones(36K)	maxPlayers=2 texMod=camo
+multi/1v1_riverbank	resource/map/multi.pak	battle_zones(41K)	maxPlayers=2
+multi/1v1_solingen_factory_aut	resource/map/multi.pak	ammunition(66K) battle_zones(61K)	maxPlayers=2 texMod=camo
+multi/1v1_tormasenvaara	resource/map/multi.pak	ammunition(47K) battle_zones(33K)	maxPlayers=2 texMod=camo
+multi/1v1_uran	resource/map/multi.pak	ammunition(148K) battle_zones(130K)	maxPlayers=2 texMod=winter
+multi/1v1_valley	resource/map/multi.pak	ammunition(56K) battle_zones(37K)	maxPlayers=2
+multi/1v1_volokolamsk	resource/map/multi.pak	battle_zones(132K)	maxPlayers=2 texMod=winter
+multi/1v1_weteringsteeg	resource/map/multi.pak	ammunition(72K) battle_zones(64K)	maxPlayers=2 texMod=camo
+multi/1v1_workshop	resource/map/multi.pak	ammunition(85K) battle_zones(59K)	maxPlayers=2 texMod=camo
+multi/2v2_Hakola	resource/map/multi.pak	ammunition(97K) battle_zones(80K)	maxPlayers=4 texMod=winter
+multi/2v2_Kainuo	resource/map/multi.pak	ammunition(44K) battle_zones(30K)	maxPlayers=4
+multi/2v2_Vainikalan	resource/map/multi.pak	ammunition(39K) battle_zones(37K)	maxPlayers=4 texMod=camo
+multi/2v2_blizzard	resource/map/multi.pak	ammunition(178K) battle_zones(164K)	maxPlayers=4 texMod=winter
+multi/2v2_bubingen	resource/map/multi.pak	ammunition(63K) battle_zones(56K)	maxPlayers=4 texMod=camo
+multi/2v2_countryside	resource/map/multi.pak	ammunition(113K) battle_zones(105K)	maxPlayers=4 texMod=camo
+multi/2v2_courtyard	resource/map/multi.pak	ammunition(50K) battle_zones(42K)	maxPlayers=4 texMod=camo
+multi/2v2_dunkirk_dunes_sum	resource/map/multi.pak	ammunition(43K) battle_zones(38K)	maxPlayers=4 texMod=camo
+multi/2v2_fall	resource/map/multi.pak	ammunition(124K) battle_zones(111K)	maxPlayers=4
+multi/2v2_gelid	resource/map/multi.pak	ammunition(82K) battle_zones(73K)	maxPlayers=4 texMod=winter
+multi/2v2_glubinka	resource/map/multi.pak	ammunition(47K) battle_zones(38K)	maxPlayers=4 texMod=camo
+multi/2v2_grave_sum	resource/map/multi.pak	ammunition(41K) battle_zones(39K)	maxPlayers=4 texMod=camo
+multi/2v2_heelsum_sum	resource/map/multi.pak	ammunition(48K) battle_zones(41K)	maxPlayers=4 texMod=camo
+multi/2v2_hunting	resource/map/multi.pak	ammunition(47K) battle_zones(35K)	maxPlayers=4 texMod=camo
+multi/2v2_hutor	resource/map/multi.pak	ammunition(46K) battle_zones(40K)	maxPlayers=4 texMod=camo
+multi/2v2_industry	resource/map/multi.pak	ammunition(45K) battle_zones(74K)	maxPlayers=4
+multi/2v2_invanovka	resource/map/multi.pak	battle_zones(74K)	maxPlayers=4 texMod=winter
+multi/2v2_karvola	resource/map/multi.pak	ammunition(191K) battle_zones(180K)	maxPlayers=4 texMod=winter
+multi/2v2_katrinovo	resource/map/multi.pak	ammunition(47K) battle_zones(32K)	maxPlayers=4 texMod=camo
+multi/2v2_kavichy_factory	resource/map/multi.pak	battle_zones(69K)	maxPlayers=4 texMod=winter
+multi/2v2_mannerheim	resource/map/multi.pak	ammunition(137K) battle_zones(126K)	maxPlayers=4 texMod=winter
+multi/2v2_marvie_ridge	resource/map/multi.pak	ammunition(133K) battle_zones(134K)	maxPlayers=4 texMod=winter
+multi/2v2_monastery	resource/map/multi.pak	ammunition(94K) battle_zones(86K)	maxPlayers=4 texMod=camo
+multi/2v2_mortain	resource/map/multi.pak	ammunition(44K) battle_zones(39K)	maxPlayers=4 texMod=camo
+multi/2v2_olshanka	resource/map/multi.pak	ammunition(53K) battle_zones(35K)	maxPlayers=4 texMod=camo
+multi/2v2_rouncy	resource/map/multi.pak	ammunition(38K) battle_zones(33K)	maxPlayers=4 texMod=camo
+multi/2v2_sainte_marie_du_mont	resource/map/multi.pak	ammunition(52K) battle_zones(42K)	maxPlayers=4 texMod=camo
+multi/2v2_shaforovo	resource/map/multi.pak	ammunition(66K) battle_zones(55K)	maxPlayers=4 texMod=camo
+multi/2v2_st_vith	resource/map/multi.pak	ammunition(64K) battle_zones(59K)	maxPlayers=4 texMod=winter
+multi/2v2_stalingrad	resource/map/multi.pak	ammunition(61K) battle_zones(54K)	maxPlayers=4
+multi/2v2_suburbs	resource/map/multi.pak	ammunition(51K) battle_zones(42K)	maxPlayers=4 texMod=camo
+multi/2v2_suishka	resource/map/multi.pak	ammunition(50K) battle_zones(89K)	maxPlayers=4 texMod=camo
+multi/2v2_tikhvin	resource/map/multi.pak	ammunition(87K) battle_zones(82K)	maxPlayers=4 texMod=winter
+multi/2v2_urban_hell	resource/map/multi.pak	ammunition(56K) battle_zones(42K)	maxPlayers=4
+multi/2v2_wesel_aut	resource/map/multi.pak	ammunition(71K) battle_zones(72K)	maxPlayers=4
+multi/2v2_ziborovo	resource/map/multi.pak	ammunition(57K) battle_zones(42K)	maxPlayers=4 texMod=camo
+multi/3v3_Hqvistvaara	resource/map/multi.pak	ammunition(49K) battle_zones(36K)	maxPlayers=6 texMod=camo
+multi/3v3_Natramala	resource/map/multi.pak	ammunition(48K) battle_zones(40K)	maxPlayers=6 texMod=camo
+multi/3v3_barrikady	resource/map/multi.pak	ammunition(64K) battle_zones(58K)	maxPlayers=6 texMod=winter
+multi/3v3_brozha	resource/map/multi.pak	ammunition(45K) battle_zones(46K)	maxPlayers=6
+multi/3v3_canals_sum	resource/map/multi.pak	ammunition(59K) battle_zones(58K)	maxPlayers=6 texMod=camo
+multi/3v3_elanskaya	resource/map/multi.pak	ammunition(60K) battle_zones(43K)	maxPlayers=6
+multi/3v3_factory	resource/map/multi.pak	ammunition(124K) battle_zones(111K)	maxPlayers=6 texMod=camo
+multi/3v3_general_winter	resource/map/multi.pak	ammunition(46K) battle_zones(44K) evacuation(44K)	maxPlayers=8 texMod=winter maxPlayers=6
+multi/3v3_glushkovo	resource/map/multi.pak	ammunition(155K) battle_zones(147K)	maxPlayers=6 texMod=winter
+multi/3v3_hamminkeln_aut	resource/map/multi.pak	ammunition(132K) battle_zones(131K)	maxPlayers=6 texMod=camo
+multi/3v3_hungary	resource/map/multi.pak	ammunition(60K) battle_zones(58K)	maxPlayers=6
+multi/3v3_hurtgenwald	resource/map/multi.pak	ammunition(100K) battle_zones(90K)	maxPlayers=6 texMod=camo
+multi/3v3_king_of_the_hill	resource/map/multi.pak	ammunition(62K) battle_zones(50K) evacuation(55K)	maxPlayers=8 texMod=camo maxPlayers=6
+multi/3v3_lakeside_airfield	resource/map/multi.pak	ammunition(43K) battle_zones(33K)	maxPlayers=6
+multi/3v3_lakhta	resource/map/multi.pak	ammunition(42K) battle_zones(36K)	maxPlayers=6 texMod=camo
+multi/3v3_lalobbe	resource/map/multi.pak	ammunition(165K) battle_zones(156K)	maxPlayers=6 texMod=winter
+multi/3v3_mikli	resource/map/multi.pak	ammunition(56K) battle_zones(41K)	maxPlayers=6 texMod=camo
+multi/3v3_mont_cassel	resource/map/multi.pak	ammunition(43K) battle_zones(44K)	maxPlayers=6
+multi/3v3_mortain_station	resource/map/multi.pak	ammunition(53K) battle_zones(41K)	maxPlayers=6 texMod=camo
+multi/3v3_posenov	resource/map/multi.pak	ammunition(51K) battle_zones(44K)	maxPlayers=6
+multi/3v3_radusha_airfield	resource/map/multi.pak	ammunition(136K) battle_zones(134K)	maxPlayers=6 texMod=Winter texMod=winter
+multi/3v3_ranes	resource/map/multi.pak	ammunition(51K) battle_zones(45K)	maxPlayers=6 texMod=camo
+multi/3v3_samree	resource/map/multi.pak	ammunition(247K) battle_zones(233K)	maxPlayers=6 texMod=winter
+multi/3v3_sopheke_quarry	resource/map/multi.pak	ammunition(54K) battle_zones(50K)	maxPlayers=6 texMod=camo
+multi/3v3_steppe	resource/map/multi.pak	ammunition(55K) battle_zones(41K)	maxPlayers=6
+multi/3v3_trenches	resource/map/multi.pak	ammunition(70K) battle_zones(66K)	maxPlayers=6
+multi/3v3_voronezh	resource/map/multi.pak	ammunition(63K) battle_zones(62K)	maxPlayers=6
+multi/3v3_wotan	resource/map/multi.pak	ammunition(81K) battle_zones(68K) evacuation(67K)	maxPlayers=8 texMod=winter maxPlayers=6
+multi/3v3_zeeland_sum	resource/map/multi.pak	ammunition(42K) battle_zones(42K)	maxPlayers=6 texMod=camo
+multi/4v4_Rikila	resource/map/multi.pak	ammunition(59K) battle_zones(45K) evacuation(47K)	maxPlayers=8 texMod=camo
+multi/4v4_Sikovitsy	resource/map/multi.pak	ammunition(109K) battle_zones(101K) evacuation(55K)	maxPlayers=8 texMod=winter texMod=Winter
+multi/4v4_Vahikkala	resource/map/multi.pak	ammunition(146K) battle_zones(40K) evacuation(57K)	maxPlayers=8 texMod=winter
+multi/4v4_arras_countryside_sum	resource/map/multi.pak	ammunition(74K) battle_zones(79K) evacuation(45K)	maxPlayers=8 texMod=camo
+multi/4v4_dubovka	resource/map/multi.pak	ammunition(121K) battle_zones(114K) evacuation(43K)	maxPlayers=8 texMod=camo
+multi/4v4_eindhoven	resource/map/multi.pak	ammunition(57K) battle_zones(42K) evacuation(45K)	maxPlayers=8 texMod=camo
+multi/4v4_fields	resource/map/multi.pak	ammunition(48K) battle_zones(41K) evacuation(47K)	maxPlayers=8 texMod=camo
+multi/4v4_grassland	resource/map/multi.pak	ammunition(62K) battle_zones(46K) evacuation(46K)	maxPlayers=8 texMod=camo
+multi/4v4_hanhijarvi	resource/map/multi.pak	ammunition(60K) battle_zones(46K) evacuation(45K)	maxPlayers=8 texMod=camo
+multi/4v4_hill_331	resource/map/multi.pak	ammunition(135K) battle_zones(128K) evacuation(41K)	maxPlayers=8 texMod=camo
+multi/4v4_hills	resource/map/multi.pak	ammunition(147K) battle_zones(144K) evacuation(46K)	maxPlayers=8 texMod=camo
+multi/4v4_houdremont	resource/map/multi.pak	ammunition(103K) battle_zones(104K) evacuation(40K)	maxPlayers=8 texMod=winter
+multi/4v4_kirjavala	resource/map/multi.pak	ammunition(147K) battle_zones(138K) evacuation(46K)	maxPlayers=8 texMod=winter
+multi/4v4_krasny_bor	resource/map/multi.pak	evacuation(45K)	maxPlayers=8 texMod=winter
+multi/4v4_kylmapuro	resource/map/multi.pak	ammunition(54K) battle_zones(39K) evacuation(46K)	maxPlayers=8 texMod=camo
+multi/4v4_lysovo	resource/map/multi.pak	ammunition(97K) battle_zones(85K) evacuation(50K)	maxPlayers=8 texMod=camo
+multi/4v4_martinville_ridge	resource/map/multi.pak	ammunition(45K) battle_zones(38K) evacuation(40K)	maxPlayers=8 texMod=camo
+multi/4v4_niemen	resource/map/multi.pak	ammunition(55K) battle_zones(50K) evacuation(46K)	maxPlayers=8 texMod=camo
+multi/4v4_olkhovatka	resource/map/multi.pak	ammunition(54K) battle_zones(36K) evacuation(38K)	maxPlayers=8 texMod=camo
+multi/4v4_purple_heart_lane	resource/map/multi.pak	ammunition(60K) battle_zones(54K) evacuation(40K)	maxPlayers=8 texMod=camo
+multi/4v4_remagen_aut	resource/map/multi.pak	ammunition(89K) battle_zones(111K) evacuation(45K)	maxPlayers=8 texMod=camo
+multi/4v4_schoppen	resource/map/multi.pak	ammunition(143K) battle_zones(145K) evacuation(41K)	maxPlayers=8 texMod=winter
+multi/4v4_shiryayevo	resource/map/multi.pak	ammunition(69K) battle_zones(62K) evacuation(45K)	maxPlayers=8 texMod=camo
+multi/4v4_swamp	resource/map/multi.pak	ammunition(124K) battle_zones(114K)	maxPlayers=8 texMod=camo
+multi/4v4_vitebsk	resource/map/multi.pak	ammunition(48K) battle_zones(47K) evacuation(45K)	maxPlayers=8 texMod=camo
+multi/4v4_vlissingen_breach	resource/map/multi.pak	ammunition(103K) battle_zones(42K) evacuation(44K)	maxPlayers=8 texMod=camo
+multi/4v4_winter_walk	resource/map/multi.pak	ammunition(48K) battle_zones(46K) evacuation(47K)	maxPlayers=8 texMod=winter
+multi/dcg_a_kalinin	resource/map/multi.pak	campaign_capture_the_flag(768K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=desert
+multi/dcg_a_runway	resource/map/multi.pak	campaign_capture_the_flag(710K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=desert
+multi/dcg_black_sea_coast	resource/map/multi.pak	campaign_capture_the_flag(765K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=winter
+multi/dcg_d_uran	resource/map/multi.pak	campaign_capture_the_flag(833K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=winter
+multi/dcg_d_vyazma	resource/map/multi.pak	campaign_capture_the_flag(769K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=desert
+multi/dcg_dubovka	resource/map/multi.pak	campaign_capture_the_flag(773K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=desert
+multi/dcg_f_barrikady	resource/map/multi.pak	campaign_capture_the_flag(721K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=desert
+multi/dcg_f_bridges_of_lysovo	resource/map/multi.pak	campaign_capture_the_flag(775K)	maxPlayers=8 mapSelection=1 landscape=wood
+multi/dcg_f_bykovo	resource/map/multi.pak	campaign_capture_the_flag(759K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=winter
+multi/dcg_f_factory	resource/map/multi.pak	campaign_capture_the_flag(861K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=winter
+multi/dcg_f_lazurnyi	resource/map/multi.pak	campaign_capture_the_flag(676K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_frozen_highlands	resource/map/multi.pak	campaign_capture_the_flag(832K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=winter
+multi/dcg_glushkovo	resource/map/multi.pak	campaign_capture_the_flag(822K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=winter
+multi/dcg_hills	resource/map/multi.pak	campaign_capture_the_flag(807K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_hilltop	resource/map/multi.pak	campaign_capture_the_flag(730K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_hungarian_swamps	resource/map/multi.pak	campaign_capture_the_flag(785K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=desert
+multi/dcg_narofominsk	resource/map/multi.pak	campaign_capture_the_flag(904K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=winter
+multi/dcg_niemen	resource/map/multi.pak	campaign_capture_the_flag(449K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_olkhovatka	resource/map/multi.pak	campaign_capture_the_flag(732K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_pinsk	resource/map/multi.pak	campaign_capture_the_flag(780K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=desert
+multi/dcg_radekhiv	resource/map/multi.pak	campaign_capture_the_flag(714K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_radusha_airfield	resource/map/multi.pak	campaign_capture_the_flag(873K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=wood
+multi/dcg_raseiniai	resource/map/multi.pak	campaign_capture_the_flag(715K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_rasputitsa	resource/map/multi.pak	campaign_capture_the_flag(715K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_ruetzen	resource/map/multi.pak	campaign_capture_the_flag(721K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=winter
+multi/dcg_rzhev	resource/map/multi.pak	campaign_capture_the_flag(712K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=winter
+multi/dcg_shaforovo	resource/map/multi.pak	campaign_capture_the_flag(724K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=wood
+multi/dcg_shiryayevo	resource/map/multi.pak	campaign_capture_the_flag(710K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=desert
+multi/dcg_stalingrad_outskirts	resource/map/multi.pak	campaign_capture_the_flag(787K)	maxPlayers=8 texMod=winter mapSelection=1 landscape=winter
+multi/dcg_velikiyeluki	resource/map/multi.pak	campaign_capture_the_flag(787K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=desert
+multi/dcg_wasteland	resource/map/multi.pak	campaign_capture_the_flag(789K)	maxPlayers=8 texMod=camo mapSelection=1 landscape=desert
+single/00-bootcamp/01_inf-control	resource/map/single.pak	0(219K)	
+single/00-bootcamp/02_vehicle-control	resource/map/single.pak	0(179K)	
+single/00-bootcamp/03_artillery-reinforcements	resource/map/single.pak	0(307K)	
+single/00-bootcamp/04_reinforcements-offmap-support	resource/map/single.pak	0(593K)	
+single/00-bootcamp/2-combat	resource/map/single.pak	0(369K)	maxPlayers=4
+single/01-rus/1941_11_typhoon	resource/map/single.pak	0(499K)	maxPlayers=4
+single/01-rus/1941_12_tikhvin	resource/map/single.pak	0(842K)	maxPlayers=4
+single/01-rus/1942_05_kerch	resource/map/single.pak	0(2158K)	maxPlayers=4
+single/01-rus/1942_10_obsich	resource/map/single.pak	0(709K)	maxPlayers=4
+single/01-rus/1942_12_winterstorm	resource/map/single.pak	0(924K)	maxPlayers=4
+single/01-rus/1944_10_courland	resource/map/single.pak	0(1768K)	maxPlayers=4
+single/02-ger/1941_10_glushkovo	resource/map/single.pak	0(726K)	maxPlayers=4
+single/02-ger/1942_01_vyazma	resource/map/single.pak	0(999K)	maxPlayers=4
+single/02-ger/1942_09_elbrus	resource/map/single.pak	0(528K)	maxPlayers=4
+single/02-ger/1943_02_krasny_bor	resource/map/single.pak	0(947K)	maxPlayers=4
+single/02-ger/1943_07_petrovka	resource/map/single.pak	0(1542K)	maxPlayers=4
+single/02-ger/1943_11_wotan	resource/map/single.pak	0(1024K)	maxPlayers=4

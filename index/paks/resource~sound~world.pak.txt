@@ -1,0 +1,153 @@
+21618	world/alarm/alarm.wav
+60	world/alarm/folder.set
+16344668	world/alarm/siren_alarm.wav
+385138	world/alarm/sirene.wav
+1536612	world/alarm/sirene00.wav
+390258	world/alarm/sirene01.wav
+66	world/alarm_bells/folder.set
+2109280	world/alarm_bells/loop/ambient_french_church_bells_01.wav
+2304216	world/alarm_bells/loop/ambient_french_church_bells_02.wav
+672736	world/alarm_bells/one_shot/ambient_french_church_bells_one_shot_01.wav
+672736	world/alarm_bells/one_shot/ambient_french_church_bells_one_shot_02.wav
+672736	world/alarm_bells/one_shot/ambient_french_church_bells_one_shot_03.wav
+52	world/automedic/folder.set
+642436	world/automedic/hint.wav
+10408336	world/environment_ambient/Finland/Battle_Ambient_Arty_Cannons_and_Small_Arms_Intense_Winter_War_FINvsSOV_Forest.wav
+10191436	world/environment_ambient/Finland/Battle_Ambient_Arty_and_Cannons_Slow_Winter_War_FINvsSOV_Forest.wav
+11730704	world/environment_ambient/battle.wav
+8864836	world/environment_ambient/battle/Battle_Ambient_Arty_Small_Arms_Intense_DDay_UkvsGER_Late.wav
+7053824	world/environment_ambient/battle/Battle_Ambient_Arty_Small_Arms_Sporatic_Early_UkvsGER.wav
+7126204	world/environment_ambient/battle/Battle_Ambient_Arty_Small_Arms_Sporatic_Late_UkvsGER.wav
+4851736	world/environment_ambient/battle/Battle_Ambient_Cannons_Small_Arms_Sporatic_DDay_UkvsGER_Late.wav
+9526336	world/environment_ambient/battle/Battle_Ambient_Cannons_Sporatic.wav
+7059116	world/environment_ambient/battle/Battle_Ambient_Small_Arms_Sporatic_Early_UkvsGER.wav
+6996752	world/environment_ambient/battle/Battle_Ambient_Small_Arms_Sporatic_Late_UkvsGER.wav
+3969104	world/environment_ambient/breeze.wav
+10584320	world/environment_ambient/crow_hood.wav
+22865852	world/environment_ambient/environment_ambient_seagulls.wav
+662236	world/environment_ambient/environment_ambient_ship_horn.wav
+12171704	world/environment_ambient/field/01.wav
+9525704	world/environment_ambient/field/02.wav
+8026304	world/environment_ambient/field/03.wav
+54	world/environment_ambient/folder.set
+60	world/environment_ambient/lightning/folder.set
+1717700	world/environment_ambient/lightning/lightning_01.wav
+1439716	world/environment_ambient/lightning/lightning_02.wav
+1522188	world/environment_ambient/lightning/lightning_03.wav
+1341604	world/environment_ambient/lightning/lightning_04.wav
+9084704	world/environment_ambient/night_crickets.wav
+11616736	world/environment_ambient/normandy/Battle_Ambient_Small_Arms_Intense_Late_War_USvsGER_Rural.wav
+28292464	world/environment_ambient/normandy/normandy_aircraft_ambience_01.wav
+2808520	world/environment_ambient/rain_thunder.wav
+45202604	world/environment_ambient/stalingrad.wav
+15435104	world/environment_ambient/summer.wav
+818340	world/environment_ambient/thunder/01.wav
+1178084	world/environment_ambient/thunder/02.wav
+1374308	world/environment_ambient/thunder/03.wav
+1489112	world/environment_ambient/thunder/04.wav
+1439716	world/environment_ambient/thunder/05.wav
+1668644	world/environment_ambient/thunder/06.wav
+1325252	world/environment_ambient/thunder/07.wav
+60	world/environment_ambient/thunder/folder.set
+67	world/environment_ambient/water/folder.set
+178290	world/environment_ambient/water/fountain.wav
+4851104	world/environment_ambient/wind_forest.wav
+15876104	world/environment_ambient/wind_subtle.wav
+45202604	world/environment_ambient/winter.wav
+60	world/environment_ambient/wood/folder.set
+4851104	world/environment_ambient/wood/wind_forest_1.wav
+3842740	world/environment_ambient/wood/wood_bend_wind.wav
+5292736	world/finland/winter/finland_winter_blizzard_01.wav
+5292816	world/finland/winter/finland_winter_blizzard_02.wav
+5293912	world/finland/winter/finland_winter_blizzard_03.wav
+5292736	world/finland/winter/finland_winter_calm_01.wav
+5292736	world/finland/winter/finland_winter_calm_02.wav
+5292736	world/finland/winter/finland_winter_calm_03.wav
+5292736	world/finland/winter/finland_winter_mild_01.wav
+5292736	world/finland/winter/finland_winter_mild_02.wav
+5292736	world/finland/winter/finland_winter_mild_03.wav
+172116	world/fire/big.wav
+172116	world/fire/big1.wav
+113616	world/fire/fireball.wav
+53	world/fire/folder.set
+172116	world/fire/medium.wav
+54	world/folder.set
+3139150	world/forest/QP01 0045 Deciduous forest morning songbirds.wav
+8423074	world/forest/QP01 0046 Deciduous forest country morning.wav
+5633652	world/forest/QP01 0047 Deciduous forest morning songbirds sapsucker.wav
+9633424	world/forest/QP01 0048 Deciduous forest morning songbirds woodpeckers.wav
+8046214	world/forest/QP01 0049 Deciduous forest morning songbirds woodpeckers.wav
+9240218	world/forest/QP01 0050 Deciduous forest morning songbirds robin.wav
+4261474	world/forest/QP01 0051 Deciduous forest day songbirds.wav
+6327934	world/forest/QP01 0062 Coniferous forest morning varied thrush.wav
+9793202	world/forest/QP01 0063 Coniferous forest ambience active.wav
+3255862	world/forest/QP01 0064 Coniferous forest night soft wind crickets.wav
+178290	world/fountain.wav
+2221554	world/insects/QP01 0028 Insect crickets isolated.wav
+2731540	world/insects/QP01 0029 Insect crickets active.wav
+2981402	world/insects/QP01 0030 Insect cricket others.wav
+6501964	world/insects/QP01 0031 Insect chorus active.wav
+3237450	world/insects/QP01 0032 Insect chorus full complex.wav
+8275512	world/insects/QP01 0033 Insect chorus limpid brook.wav
+4224628	world/insects/QP01 0034 Jungle wetland insects.wav
+13049418	world/insects/QP01 0035 Forest quiet insects.wav
+9270912	world/insects/QP01 0120 Riparian Zone night insects.wav
+74	world/instrument/folder.set
+994692	world/instrument/piano/piano_1.wav
+997684	world/instrument/piano/piano_2.wav
+1019700	world/instrument/piano/piano_3.wav
+1007880	world/instrument/piano/piano_4.wav
+77	world/instrument/speaker/folder.set
+2899720	world/instrument/speaker/oddball_tank.wav
+52	world/pointer/folder.set
+494372	world/pointer/pointer.wav
+4015618	world/rain/QP01 0011 Rain soft.wav
+3448352	world/rain/QP01 0012 Rain moderate.wav
+3681812	world/rain/QP01 0013 Rain strong.wav
+7607836	world/rain/QP01 0014 Rain downpour.wav
+4099612	world/rain/QP01 0015 Rain storm aftermath.wav
+6008352	world/sea/QP01 0021 Surf small detailed.wav
+8560142	world/sea/QP01 0022 Surf mod small pebbled.wav
+6235682	world/sea/QP01 0023 Surf moderate sandy.wav
+10509888	world/sea/QP01 0024 Surf brilliant.wav
+10872348	world/sea/QP01 0025 Surf full detailed.wav
+11619852	world/sea/QP01 0026 Surf full dramatic.wav
+5170738	world/sea/QP01 0027 Surf distant.wav
+4759116	world/sea/QP01 0074 Ocean shore wave lap gull circles.wav
+8769140	world/sea/QP01 0075 Ocean shore waves delicate birds.wav
+8564352	world/sea/QP01 0076 Ocean shore waves distant forest birds.wav
+6659666	world/sea/QP01 0077 Ocean shore waves distant sparrow sings.wav
+60	world/sea/folder.set
+6094270	world/thunder/QP01 0010 Thunder very distant rolling_01.wav
+18054700	world/thunder/QP01 0016 Thunderstorm.wav
+1120316	world/thunder/close/QP01 0007 Thunder close.wav
+11857592	world/tropical/QP01 0036 Tropical forest morning ambience waterdrops.wav
+8437332	world/tropical/QP01 0037 Tropical forest morning.wav
+7185960	world/tropical/QP01 0038 Tropical forest morning.wav
+9002598	world/tropical/QP01 0039 Tropical forest day.wav
+7421520	world/tropical/QP01 0040 Tropical forest day subtle stream.wav
+5279320	world/tropical/QP01 0041 Tropical forest stream.wav
+7829032	world/tropical/QP01 0042 Tropical forest night.wav
+2762274	world/tropical/QP01 0044 Tropical forest howler monkey.wav
+2598432	world/water/QP01 0017 Stream sparkling.wav
+2522644	world/water/QP01 0018 Stream moderate.wav
+4478476	world/water/QP01 0019 Stream rolling intricate.wav
+2686476	world/water/QP01 0020 River.wav
+66	world/water/folder.set
+2598432	world/water/small/QP01 0017 Stream sparkling.wav
+73	world/water/small/folder.set
+2522644	world/water/stream/QP01 0018 Stream moderate.wav
+4478476	world/water/stream/QP01 0019 Stream rolling intricate.wav
+74	world/water/stream/folder.set
+7055066	world/wetland/QP01 0096 Wetland lake early morning.wav
+10100338	world/wetland/QP01 0097 Wetland pond forested morning.wav
+3239492	world/wetland/QP01 0098 Wetland marsh busy diverse.wav
+12078810	world/wetland/QP01 0099 Wetland lake birds trout.wav
+3759760	world/wetland/QP01 0108 Wetland pac chorus frog chorus.wav
+7165522	world/wetland/QP01 0112 Wetland spadefoot toad chorus.wav
+3800580	world/wind/QP01 0001 Wind soft.wav
+1278728	world/wind/QP01 0002 Wind mod soft.wav
+5617186	world/wind/QP01 0003 Wind moderate.wav
+4867600	world/wind/QP01 0004 Wind mod strong.wav
+7214580	world/wind/QP01 0005 Wind howling.wav
+4285948	world/wind/QP01 0006 Wind strong.wav
