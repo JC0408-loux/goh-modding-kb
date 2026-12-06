@@ -1,6 +1,6 @@
 # 70 — Mods already built (design, status, lessons)
 
-Build scripts are in `mods/<Name>/build.ps1` of this repo; the working copies live in `C:\Users\Jeffrey\Documents\GoH_<Name>\` (`src\build.ps1` → `mod\<Name>\`). Built mod folders contain patched copies of stock files and are deliberately not in the repo.
+Build scripts are in `mods/<Name>/build.ps1` of this repo; the working copies live in `%USERPROFILE%\Documents\GoH_<Name>\` (originally `C:\Users\Jeffrey\Documents\`) (`src\build.ps1` → `mod\<Name>\`). Built mod folders contain patched copies of stock files and are deliberately not in the repo.
 
 ## GrenadeAI v0.1 (2026-11-14) — infantry throw frag grenades more often and more sensibly
 

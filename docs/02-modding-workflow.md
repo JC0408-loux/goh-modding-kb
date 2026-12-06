@@ -29,7 +29,7 @@ Several enabled mods that replace the same file conflict (one wins); keep mods o
 
 ## Build pattern (PowerShell, no other tooling needed on this machine)
 
-Machine facts: no Python, no 7z, no `gh`; Git Bash (`unzip`, `perl`, `awk`) and Windows PowerShell 5.1 are available. .NET `System.IO.Compression.ZipFile` reads the paks (zip64 works).
+Machine facts (earlier machine; re-check on the current one): no 7z, no `gh`; Python 3.12 and the universal-modder `um` CLI are now available; Git Bash (`unzip`, `perl`, `awk`) and Windows PowerShell 5.1 are available. .NET `System.IO.Compression.ZipFile` reads the paks (zip64 works).
 
 ```powershell
 Add-Type -AssemblyName System.IO.Compression.FileSystem

@@ -6,9 +6,23 @@ This repo is the result of a full survey of **Call to Arms – Gates of Hell: Os
 
 1. **Read `docs/` before touching the game.** Do not re-explore the game folder. Do not tell the user that the notes are insufficient or that you need to re-read the game.
 2. If you need an exact value that is not written here, that is a **lookup, not a re-read**: find the file in `index/paks/` or `index/catalogs/`, then read that single file straight from the pak with `tools/goh-cat.ps1` (or `unzip -p`). Do it silently and carry on.
-3. Never write into the game folder. Build mods in `C:\Users\Jeffrey\Documents\GoH_<ModName>\` with a PowerShell `src\build.ps1` that reads originals from the paks, patches them with anchored replacements (stop if an anchor is missing), checks brace balance, and writes UTF-8 without BOM into `mod\<ModName>\`. See `docs/02-modding-workflow.md` and `mods/`.
-4. You cannot run the game. The user tests and reports back (error dialogs show file + line; `game.log` is empty on this machine). List every unverified assumption in the mod's README and give each risky change an off-switch in the build script.
+3. Never write into the game folder. Build mods in `%USERPROFILE%\Documents\GoH_<ModName>\` (e.g. `C:\Users\<user>\Documents\GoH_<ModName>\`) with a PowerShell `src\build.ps1` that reads originals from the paks, patches them with anchored replacements (stop if an anchor is missing), checks brace balance, and writes UTF-8 without BOM into `mod\<ModName>\`. See `docs/02-modding-workflow.md` and `mods/`.
+4. Testing: by default the user tests and reports back (error dialogs show file + line; `game.log` is empty on this machine). If the **universal-modder** toolkit is installed (see "Companion toolkit" below), use its `game-automation` skill to launch the game, screenshot it and read errors yourself, **single-player / local only**, and tell the user what you could and could not verify. Either way, list every unverified assumption in the mod's README and give each risky change an off-switch in the build script.
 5. The user is a Traditional Chinese speaker with no coding background who wants results, not tutorials. Answer in Traditional Chinese. Offer ideas, but never let a mod override the player's own orders.
+
+## Companion toolkit: universal-modder
+
+If the skills from `rehan-remade/universal-modder` are installed (`~/.claude/skills`, plus the `um` CLI; clone at `%USERPROFILE%\universal-modder`), use them **on top of** this KB, never instead of it. This KB is the source of truth for Gates of Hell facts; the skills supply method.
+
+| Need | Skill |
+|---|---|
+| Launch / screenshot / drive the game, verify the unverified items in `docs/90` | `game-automation` |
+| Engine limit reached (Lua / mission script / `set/` cannot do it): read `call_to_arms.exe` with Ghidra etc. | `reverse-engineering` |
+| Icons, textures, sounds, 3D | `fal-assets`, `asset-pipeline` |
+| Package and release a mod | `publish-mod` |
+| Record a demo clip | `showcase-video` |
+
+Limits that stay in force: single-player / local testing only; never write into the game folder; no bypassing of anti-cheat or online-play protections; engine-level patches break on game updates (state the tested version, 1.067).
 
 ## Reading order
 

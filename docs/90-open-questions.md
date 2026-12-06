@@ -27,7 +27,7 @@ Everything in `docs/` that was read from game files is fact about v1.067. The it
 - `map_editor(eng).pdf`: only skimmed.
 
 ## Machine / environment notes (this PC)
-- No Python, no 7-Zip, no `gh`, no `pdftoppm`. Use PowerShell 5.1, Git Bash (`unzip`, `perl` with `Compress::Zlib`, `awk`).
+- Earlier survey machine: no Python, no 7-Zip, no `gh`, no `pdftoppm`. Current machine: Python 3.12 and the `um` CLI (universal-modder) are installed; git is not. Use PowerShell 5.1, Git Bash (`unzip`, `perl` with `Compress::Zlib`, `awk`).
 - Git Bash `unzip`: `*` does not cross `/`; use `**`.
 - Git has no global user identity configured; commits in this repo set it per command.
 - Game log `Documents\my games\gates of hell\log\game.log` stays empty.
